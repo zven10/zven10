@@ -64,6 +64,9 @@ During my internship at **OACA**, Tunisia's civil aviation and airports authorit
 <a href="https://github.com/zven10/transconnect-project"><img src="assets/card-transconnect.svg" width="49%" alt="TransConnect: Django platform connecting shippers and carriers" /></a>
 <a href="https://zven10.github.io"><img src="assets/card-sgs3d.svg" width="49%" alt="SGS3D: airport obstacle checks against ICAO Annex 14" /></a>
 </p>
+<p align="center">
+<a href="https://github.com/zven10/fightclock"><img src="assets/card-fightclock.svg" width="98.5%" alt="Fight Clock: how unlikely any UFC finish was, with the fight in 3D" /></a>
+</p>
 
 <details>
 <summary><b>✦ MarsVision AI: features & technical highlights</b></summary>
@@ -109,6 +112,19 @@ During my internship at **OACA**, Tunisia's civil aviation and airports authorit
 
 - Built during my internship at **OACA** (Office de l'Aviation Civile et des Aéroports)
 - Checks obstacles around airports for compliance with **ICAO Annex 14** obstacle limitation surfaces
+
+</details>
+
+<details>
+<summary><b>✦ Fight Clock: features & technical highlights</b></summary>
+<br />
+
+- **[Live page](https://zven10.github.io/fightclock/):** look up any UFC fight since 2010, see how unlikely its ending was and watch it in 3D
+- **Survival model** with competing risks: for every minute, the chance of a KO/TKO, a submission or the fight going on
+- **Leak-free test:** always trained on earlier years only, then scored on 2,566 fights from 2022 to 2026
+- **Results:** beats the division average on all three questions and stays level with gradient boosting
+- **Credibility shrinkage**, so two quick knockouts don't make a newcomer the most dangerous fighter in history
+- **3D films in the browser** with three.js: the real winner, finishing move and time, moved by inverse kinematics
 
 </details>
 
